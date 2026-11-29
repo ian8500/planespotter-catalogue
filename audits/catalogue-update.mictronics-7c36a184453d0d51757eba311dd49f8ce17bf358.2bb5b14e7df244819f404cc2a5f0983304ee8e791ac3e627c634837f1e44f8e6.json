@@ -1,0 +1,81 @@
+{
+  "baseRevision": "mictronics-8329f3fb9de8fe643ede85691db1b58583646ee7",
+  "checks": {
+    "allPackagePayloadLimits": true,
+    "allPackageRowLimits": true,
+    "baseRevisionChain": true,
+    "deactivationGuard": true,
+    "deterministicOrdering": true,
+    "minimumSourceRows": true,
+    "ownerPiiExcluded": true,
+    "priorDatabaseOpenedReadOnly": true,
+    "priorDatabaseQuickCheck": true,
+    "runtimeContract": true,
+    "runtimeIndexLimit": true,
+    "typesBeforeAircraft": true
+  },
+  "comparisonSha256": "979cef2386b2cf75bcc7ddb78199c6bd9690e25b661c493643b751036bdce68a",
+  "counts": {
+    "aircraftDeactivated": 0,
+    "aircraftDeactivationCandidates": 413,
+    "aircraftDeactivationsSuppressed": 413,
+    "aircraftInserted": 241,
+    "aircraftReactivated": 0,
+    "aircraftSameSourceDeactivationCandidates": 413,
+    "aircraftSkippedMissingRegistration": 1,
+    "aircraftTypesAdded": 0,
+    "aircraftTypesUnchanged": 2788,
+    "aircraftTypesUpdated": 0,
+    "aircraftUnchanged": 457086,
+    "aircraftUpdated": 10,
+    "airlinesEmitted": 0,
+    "ownerPiiFieldsEmitted": 0,
+    "priorActiveAircraft": 457509,
+    "priorAircraftInvalidTypeCodes": 0,
+    "priorAircraftRows": 457509,
+    "priorAircraftTypeRowsSkipped": 0,
+    "runtimeDeltaRows": 251,
+    "sourceAircraftRows": 457338,
+    "sourceAircraftTypes": 2788,
+    "sourceAircraftWithRegistration": 457337,
+    "sourceAircraftWithoutRegistration": 1
+  },
+  "deactivation": {
+    "candidateRows": 413,
+    "emittedRows": 0,
+    "policy": "none",
+    "rowProvenanceRequired": true,
+    "sameSourceCandidateRows": 413,
+    "suppressedRows": 413,
+    "trustedSameSource": true
+  },
+  "generatedAt": "2026-11-29T09:18:13Z",
+  "index": {
+    "bytes": 899,
+    "sha256": "78b250e22ce85c9fefa96efb6c0f56a19747242333ed98676c7a41129cffcf57"
+  },
+  "input": {
+    "contentSha256": "f2a9eb0729bc13a240b8f4a933fc2e50fc69407293683d3fec8543e1748cda05",
+    "format": "Mictronics indexedDB",
+    "kind": "zip"
+  },
+  "kind": "planespotter-aircraft-catalogue-chain-audit",
+  "packages": [
+    {
+      "baseRevision": "mictronics-8329f3fb9de8fe643ede85691db1b58583646ee7",
+      "part": 1,
+      "payloadBytes": 29823,
+      "payloadSha256": "979cef2386b2cf75bcc7ddb78199c6bd9690e25b661c493643b751036bdce68a",
+      "payloadUrl": "catalogue-delta.part-0001.979cef2386b2cf75bcc7ddb78199c6bd9690e25b661c493643b751036bdce68a.json",
+      "revision": "mictronics-7c36a184453d0d51757eba311dd49f8ce17bf358",
+      "rows": 251,
+      "stage": "aircraft"
+    }
+  ],
+  "prior": {
+    "revision": "mictronics-8329f3fb9de8fe643ede85691db1b58583646ee7",
+    "sourceId": "mictronics-aircraft-database"
+  },
+  "revision": "mictronics-7c36a184453d0d51757eba311dd49f8ce17bf358",
+  "schemaVersion": 1
+}
