@@ -385,6 +385,22 @@
         "name": "Mictronics Aircraft Database",
         "url": "https://github.com/Mictronics/aircraft-database"
       }
+    },
+    {
+      "baseRevision": "mictronics-7c36a184453d0d51757eba311dd49f8ce17bf358",
+      "generatedAt": "2026-12-06T08:48:14Z",
+      "payloadBytes": 19689,
+      "payloadSha256": "dd356371dd23c6a9fa8e529b12f3922a2ffecb223466bef5192db59e5028fc3f",
+      "payloadUrl": "catalogue-delta.part-0001.dd356371dd23c6a9fa8e529b12f3922a2ffecb223466bef5192db59e5028fc3f.json",
+      "revision": "mictronics-16b2610f8d1a58a5b02b8d28664adcfe43c12922",
+      "schemaVersion": 1,
+      "source": {
+        "id": "mictronics-aircraft-database",
+        "licence": "ODC Attribution License (ODC-By)",
+        "licenceUrl": "https://github.com/Mictronics/aircraft-database/blob/main/LICENSE",
+        "name": "Mictronics Aircraft Database",
+        "url": "https://github.com/Mictronics/aircraft-database"
+      }
     }
   ]
 }
