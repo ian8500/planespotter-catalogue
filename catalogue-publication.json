@@ -5,17 +5,17 @@
     "url": "ATTRIBUTION.md"
   },
   "chain": {
-    "bytes": 20644,
-    "sha256": "ced798290cc347715461bb2f0010340e9211c05cb937a35288a4e0e66c19c76a",
+    "bytes": 22297,
+    "sha256": "e16762750e5be50977a40dd84168c21ebcdfab651f929d5a346da13fa098a688",
     "url": "catalogue-chain.json"
   },
-  "generatedAt": "2026-12-06T08:48:14Z",
+  "generatedAt": "2026-12-13T07:41:26Z",
   "kind": "planespotter-aircraft-catalogue-publication",
-  "lastObservedArchiveSha256": "9b5b7571b3b9b3ce2941e4ad4c9b4593e8f7cb534cecfff4bc80dcddd102af56",
-  "lastObservedAt": "2026-12-06T08:48:14Z",
-  "lastObservedUpstreamBlobSha": "4cf9be0e3d3dfc3166f57418c75e176f1f2e0543",
-  "lastObservedUpstreamRevision": "16b2610f8d1a58a5b02b8d28664adcfe43c12922",
-  "latestRevision": "mictronics-16b2610f8d1a58a5b02b8d28664adcfe43c12922",
+  "lastObservedArchiveSha256": "fd73613bdf46956a2099edf2607fda68bbb5e32d44eb87a78ce825893b1afe67",
+  "lastObservedAt": "2026-12-13T07:41:26Z",
+  "lastObservedUpstreamBlobSha": "3fa1affdab16233e974ad4121b8401ee3ac28c4c",
+  "lastObservedUpstreamRevision": "39ccb700a2b1f3f5e8ad473091fdf17a2750fac2",
+  "latestRevision": "mictronics-39ccb700a2b1f3f5e8ad473091fdf17a2750fac2",
   "releases": [
     {
       "audit": {
@@ -544,6 +544,39 @@
       "sourceContentSha256": "b03a2eade4842050e12e7594223a4c9df641d0bb2a5bc9479142802c46e3a712",
       "upstreamBlobSha": "4cf9be0e3d3dfc3166f57418c75e176f1f2e0543",
       "upstreamRevision": "16b2610f8d1a58a5b02b8d28664adcfe43c12922"
+    },
+    {
+      "audit": {
+        "bytes": 3246,
+        "sha256": "9a3508cb19e1ae2f89ab3561bc1ab23b356d727ae7ed06ccaab10e234b6b2464",
+        "url": "audits/catalogue-update.mictronics-39ccb700a2b1f3f5e8ad473091fdf17a2750fac2.9a3508cb19e1ae2f89ab3561bc1ab23b356d727ae7ed06ccaab10e234b6b2464.json"
+      },
+      "baseRevision": "mictronics-16b2610f8d1a58a5b02b8d28664adcfe43c12922",
+      "canonicalState": {
+        "aircraftRows": 458003,
+        "aircraftTypeRows": 2793,
+        "logicalSha256": "ba37998f57fa7154bdffa19ea285ecd670824fad534352944af1c9fdc8d13060",
+        "revision": "mictronics-39ccb700a2b1f3f5e8ad473091fdf17a2750fac2",
+        "sourceOwnedAircraftRows": 458003
+      },
+      "generatedAt": "2026-12-13T07:41:26Z",
+      "indexSnapshot": {
+        "bytes": 22297,
+        "sha256": "e16762750e5be50977a40dd84168c21ebcdfab651f929d5a346da13fa098a688",
+        "url": "indexes/catalogue-chain.e16762750e5be50977a40dd84168c21ebcdfab651f929d5a346da13fa098a688.json"
+      },
+      "revision": "mictronics-39ccb700a2b1f3f5e8ad473091fdf17a2750fac2",
+      "safety": {
+        "bootstrapApproved": false,
+        "changeRatio": 0.0002533365073194595,
+        "deactivationPolicy": "none",
+        "largeChangeApproved": false
+      },
+      "sourceAircraftRows": 457530,
+      "sourceArchiveSha256": "fd73613bdf46956a2099edf2607fda68bbb5e32d44eb87a78ce825893b1afe67",
+      "sourceContentSha256": "428529371fc549c60326ba45a77eba84056a739a5d14f631ba6cf6cecf2e661f",
+      "upstreamBlobSha": "3fa1affdab16233e974ad4121b8401ee3ac28c4c",
+      "upstreamRevision": "39ccb700a2b1f3f5e8ad473091fdf17a2750fac2"
     }
   ],
   "schemaVersion": 1,
@@ -554,8 +587,8 @@
     "name": "Mictronics Aircraft Database",
     "url": "https://github.com/Mictronics/aircraft-database"
   },
-  "sourceArchiveSha256": "9b5b7571b3b9b3ce2941e4ad4c9b4593e8f7cb534cecfff4bc80dcddd102af56",
-  "sourceContentSha256": "b03a2eade4842050e12e7594223a4c9df641d0bb2a5bc9479142802c46e3a712",
-  "upstreamBlobSha": "4cf9be0e3d3dfc3166f57418c75e176f1f2e0543",
-  "upstreamRevision": "16b2610f8d1a58a5b02b8d28664adcfe43c12922"
+  "sourceArchiveSha256": "fd73613bdf46956a2099edf2607fda68bbb5e32d44eb87a78ce825893b1afe67",
+  "sourceContentSha256": "428529371fc549c60326ba45a77eba84056a739a5d14f631ba6cf6cecf2e661f",
+  "upstreamBlobSha": "3fa1affdab16233e974ad4121b8401ee3ac28c4c",
+  "upstreamRevision": "39ccb700a2b1f3f5e8ad473091fdf17a2750fac2"
 }

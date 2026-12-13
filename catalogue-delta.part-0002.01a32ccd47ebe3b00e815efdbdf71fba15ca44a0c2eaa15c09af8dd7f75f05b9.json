@@ -1,0 +1,714 @@
+{
+  "aircraft": [
+    {
+      "active": true,
+      "icao24": "00869e",
+      "registration": "ZS-CMN",
+      "typeCode": "B190"
+    },
+    {
+      "active": true,
+      "icao24": "01028b",
+      "registration": "SU-GGK",
+      "typeCode": "A359"
+    },
+    {
+      "active": true,
+      "icao24": "0a80fd",
+      "registration": "C6-GL5T",
+      "typeCode": "GL5T"
+    },
+    {
+      "active": true,
+      "icao24": "31e00f",
+      "registration": "I-C574",
+      "typeCode": "MM24"
+    },
+    {
+      "active": true,
+      "icao24": "32008a",
+      "registration": "MM82248",
+      "typeCode": "A139"
+    },
+    {
+      "active": true,
+      "icao24": "33fc39",
+      "registration": "CSX82250",
+      "typeCode": "A149"
+    },
+    {
+      "active": true,
+      "icao24": "33fc4b",
+      "registration": "CSX82259",
+      "typeCode": "A149"
+    },
+    {
+      "active": true,
+      "icao24": "33fc4c",
+      "registration": "CSX82243",
+      "typeCode": "A149"
+    },
+    {
+      "active": true,
+      "icao24": "38063a",
+      "registration": "F-WWJP",
+      "typeCode": "F2TH"
+    },
+    {
+      "active": true,
+      "icao24": "381d3b",
+      "registration": "TWR",
+      "typeCode": "TWR"
+    },
+    {
+      "active": true,
+      "icao24": "381ddb",
+      "registration": "TWR",
+      "typeCode": "TWR"
+    },
+    {
+      "active": true,
+      "icao24": "38245a",
+      "registration": "F-WWFY",
+      "typeCode": "F900"
+    },
+    {
+      "active": true,
+      "icao24": "39a44f",
+      "registration": "F-HJCP",
+      "typeCode": "FA7X"
+    },
+    {
+      "active": true,
+      "icao24": "39b264",
+      "registration": "F-HMTE",
+      "typeCode": "C551"
+    },
+    {
+      "active": true,
+      "icao24": "3aac46",
+      "registration": "F-MJHE",
+      "typeCode": "H160"
+    },
+    {
+      "active": true,
+      "icao24": "3c1fe5",
+      "registration": "GND",
+      "typeCode": "GND"
+    },
+    {
+      "active": true,
+      "icao24": "3c1ff2",
+      "registration": "TWR",
+      "typeCode": "TWR"
+    },
+    {
+      "active": true,
+      "icao24": "3c1ff3",
+      "registration": "TWR",
+      "typeCode": "TWR"
+    },
+    {
+      "active": true,
+      "icao24": "3c1ff4",
+      "registration": "TWR",
+      "typeCode": "TWR"
+    },
+    {
+      "active": true,
+      "icao24": "3c1ff5",
+      "registration": "TWR",
+      "typeCode": "TWR"
+    },
+    {
+      "active": true,
+      "icao24": "3c1ff6",
+      "registration": "TWR",
+      "typeCode": "TWR"
+    },
+    {
+      "active": true,
+      "icao24": "3c1ff7",
+      "registration": "TWR",
+      "typeCode": "TWR"
+    },
+    {
+      "active": true,
+      "icao24": "3c1ff8",
+      "registration": "TWR",
+      "typeCode": "TWR"
+    },
+    {
+      "active": true,
+      "icao24": "3c1ff9",
+      "registration": "TWR",
+      "typeCode": "TWR"
+    },
+    {
+      "active": true,
+      "icao24": "3c1ffa",
+      "registration": "TWR",
+      "typeCode": "TWR"
+    },
+    {
+      "active": true,
+      "icao24": "3c1ffb",
+      "registration": "TWR",
+      "typeCode": "TWR"
+    },
+    {
+      "active": true,
+      "icao24": "3c1ffc",
+      "registration": "GND",
+      "typeCode": "GND"
+    },
+    {
+      "active": true,
+      "icao24": "3c1ffd",
+      "registration": "GND",
+      "typeCode": "GND"
+    },
+    {
+      "active": true,
+      "icao24": "3c4a25",
+      "registration": "D-ABQE",
+      "typeCode": "DH8D"
+    },
+    {
+      "active": true,
+      "icao24": "403275",
+      "registration": "G-DJNH",
+      "typeCode": "FOX"
+    },
+    {
+      "active": true,
+      "icao24": "44018f",
+      "registration": "OE-IFX",
+      "typeCode": "A321"
+    },
+    {
+      "active": true,
+      "icao24": "4404b4",
+      "registration": "OE-IGA",
+      "typeCode": "A321"
+    },
+    {
+      "active": true,
+      "icao24": "447af0",
+      "registration": "EMER",
+      "typeCode": "EMER"
+    },
+    {
+      "active": true,
+      "icao24": "447af1",
+      "registration": "EMER",
+      "typeCode": "EMER"
+    },
+    {
+      "active": true,
+      "icao24": "447af2",
+      "registration": "EMER",
+      "typeCode": "EMER"
+    },
+    {
+      "active": true,
+      "icao24": "447af3",
+      "registration": "EMER",
+      "typeCode": "EMER"
+    },
+    {
+      "active": true,
+      "icao24": "447af4",
+      "registration": "EMER",
+      "typeCode": "EMER"
+    },
+    {
+      "active": true,
+      "icao24": "447af5",
+      "registration": "EMER",
+      "typeCode": "EMER"
+    },
+    {
+      "active": true,
+      "icao24": "447af6",
+      "registration": "GND",
+      "typeCode": "GND"
+    },
+    {
+      "active": true,
+      "icao24": "447af7",
+      "registration": "GND",
+      "typeCode": "GND"
+    },
+    {
+      "active": true,
+      "icao24": "447af8",
+      "registration": "GND",
+      "typeCode": "GND"
+    },
+    {
+      "active": true,
+      "icao24": "447af9",
+      "registration": "GND",
+      "typeCode": "GND"
+    },
+    {
+      "active": true,
+      "icao24": "447afa",
+      "registration": "GND",
+      "typeCode": "GND"
+    },
+    {
+      "active": true,
+      "icao24": "447afb",
+      "registration": "EMER",
+      "typeCode": "EMER"
+    },
+    {
+      "active": true,
+      "icao24": "457c14",
+      "registration": "707",
+      "typeCode": "AS32"
+    },
+    {
+      "active": true,
+      "icao24": "474818",
+      "registration": "TWR",
+      "typeCode": "TWR"
+    },
+    {
+      "active": true,
+      "icao24": "474819",
+      "registration": "TWR",
+      "typeCode": "TWR"
+    },
+    {
+      "active": true,
+      "icao24": "47481a",
+      "registration": "TWR",
+      "typeCode": "TWR"
+    },
+    {
+      "active": true,
+      "icao24": "47a0f3",
+      "registration": "LN-OPC",
+      "typeCode": "AS50"
+    },
+    {
+      "active": true,
+      "icao24": "4844ae",
+      "registration": "P4-ICON",
+      "typeCode": "GLF4"
+    },
+    {
+      "active": true,
+      "icao24": "4984c9",
+      "registration": "9844",
+      "typeCode": "MI8"
+    },
+    {
+      "active": true,
+      "icao24": "49d6df",
+      "registration": "OK-ACS",
+      "typeCode": "SF50"
+    },
+    {
+      "active": true,
+      "icao24": "4b15a5",
+      "registration": "HB-IFD",
+      "typeCode": "A359"
+    },
+    {
+      "active": true,
+      "icao24": "4b7f42",
+      "registration": "TWR",
+      "typeCode": "TWR"
+    },
+    {
+      "active": true,
+      "icao24": "4b805e",
+      "registration": "98",
+      "typeCode": "C30J"
+    },
+    {
+      "active": true,
+      "icao24": "4b83b9",
+      "registration": "EM-890",
+      "typeCode": "BE9L"
+    },
+    {
+      "active": true,
+      "icao24": "4b83ca",
+      "registration": "EM-891",
+      "typeCode": "BE9L"
+    },
+    {
+      "active": true,
+      "icao24": "4ca44c",
+      "registration": "TWR",
+      "typeCode": "TWR"
+    },
+    {
+      "active": true,
+      "icao24": "4ca44d",
+      "registration": "TWR",
+      "typeCode": "TWR"
+    },
+    {
+      "active": true,
+      "icao24": "4ca44e",
+      "registration": "TWR",
+      "typeCode": "TWR"
+    },
+    {
+      "active": true,
+      "icao24": "4ca44f",
+      "registration": "TWR",
+      "typeCode": "TWR"
+    },
+    {
+      "active": true,
+      "icao24": "4ca8fe",
+      "registration": "EI-HED",
+      "typeCode": "A332"
+    },
+    {
+      "active": true,
+      "icao24": "505839",
+      "registration": "OM-ATY",
+      "typeCode": "EC35"
+    },
+    {
+      "active": true,
+      "icao24": "50fdd3",
+      "registration": "59BLUE",
+      "typeCode": "EC25"
+    },
+    {
+      "active": true,
+      "icao24": "717030",
+      "registration": "HZ-AL58",
+      "typeCode": "A139"
+    },
+    {
+      "active": true,
+      "icao24": "717033",
+      "registration": "HZ-AL59",
+      "typeCode": "A139"
+    },
+    {
+      "active": true,
+      "icao24": "782434",
+      "registration": "B-65AR",
+      "typeCode": "C919"
+    },
+    {
+      "active": true,
+      "icao24": "782475",
+      "registration": "B-229S",
+      "typeCode": "B38M"
+    },
+    {
+      "active": true,
+      "icao24": "7824ca",
+      "registration": "B-32TH",
+      "typeCode": "A21N"
+    },
+    {
+      "active": true,
+      "icao24": "782531",
+      "registration": "B-32UH",
+      "typeCode": "A20N"
+    },
+    {
+      "active": true,
+      "icao24": "78253e",
+      "registration": "B-22A9",
+      "typeCode": "B738"
+    },
+    {
+      "active": true,
+      "icao24": "782542",
+      "registration": "B-32UR",
+      "typeCode": "A21N"
+    },
+    {
+      "active": true,
+      "icao24": "7a2394",
+      "registration": "61",
+      "typeCode": "AN12"
+    },
+    {
+      "active": true,
+      "icao24": "7a2493",
+      "registration": "82",
+      "typeCode": "ZZZZ"
+    },
+    {
+      "active": true,
+      "icao24": "7a2af5",
+      "registration": "30371",
+      "typeCode": "ZZZZ"
+    },
+    {
+      "active": true,
+      "icao24": "7a2b07",
+      "registration": "30771",
+      "typeCode": "ZZZZ"
+    },
+    {
+      "active": true,
+      "icao24": "7a2b08",
+      "registration": "30772",
+      "typeCode": "ZZZZ"
+    },
+    {
+      "active": true,
+      "icao24": "7a2d62",
+      "registration": "52611",
+      "typeCode": "ZZZZ"
+    },
+    {
+      "active": true,
+      "icao24": "7a2d63",
+      "registration": "52612",
+      "typeCode": "ZZZZ"
+    },
+    {
+      "active": true,
+      "icao24": "7a3082",
+      "registration": "11455",
+      "typeCode": "Y20"
+    },
+    {
+      "active": true,
+      "icao24": "7a3087",
+      "registration": "11259",
+      "typeCode": "Y20"
+    },
+    {
+      "active": true,
+      "icao24": "7a3089",
+      "registration": "11352",
+      "typeCode": "Y20"
+    },
+    {
+      "active": true,
+      "icao24": "7b02a7",
+      "registration": "H2021022",
+      "typeCode": "AN12"
+    },
+    {
+      "active": true,
+      "icao24": "7c644c",
+      "registration": "VH-T3I",
+      "typeCode": "PC12"
+    },
+    {
+      "active": true,
+      "icao24": "7caebe",
+      "registration": "VH-8SW",
+      "typeCode": "SS2T"
+    },
+    {
+      "active": true,
+      "icao24": "7caf08",
+      "registration": "VH-8UY",
+      "typeCode": "BE20"
+    },
+    {
+      "active": true,
+      "icao24": "7cf8c2",
+      "registration": "A32-350",
+      "typeCode": "B350"
+    },
+    {
+      "active": true,
+      "icao24": "8953fa",
+      "registration": "TUDB201",
+      "typeCode": "EC45"
+    },
+    {
+      "active": true,
+      "icao24": "8953fb",
+      "registration": "TUDB202",
+      "typeCode": "EC45"
+    },
+    {
+      "active": true,
+      "icao24": "896746",
+      "registration": "A6-ARJ",
+      "typeCode": "A20N"
+    },
+    {
+      "active": true,
+      "icao24": "a34130",
+      "registration": "N309EL",
+      "typeCode": "GA5C"
+    },
+    {
+      "active": true,
+      "icao24": "a43b86",
+      "registration": "N372DB",
+      "typeCode": "CL30"
+    },
+    {
+      "active": true,
+      "icao24": "a79771",
+      "registration": "N589BA",
+      "typeCode": "GA5C"
+    },
+    {
+      "active": true,
+      "icao24": "a7ca7f",
+      "registration": "2282",
+      "typeCode": "AT8T"
+    },
+    {
+      "active": true,
+      "icao24": "adfdb1",
+      "registration": "91-00108",
+      "typeCode": "GLF4"
+    },
+    {
+      "active": true,
+      "icao24": "ae0166",
+      "registration": "86-0201",
+      "typeCode": "GLF3"
+    },
+    {
+      "active": true,
+      "icao24": "ae0956",
+      "registration": "80-1074",
+      "typeCode": "U2"
+    },
+    {
+      "active": true,
+      "icao24": "ae58dc",
+      "registration": "168941",
+      "typeCode": "F18S"
+    },
+    {
+      "active": true,
+      "icao24": "ae60f9",
+      "registration": "169641",
+      "typeCode": "F18S"
+    },
+    {
+      "active": true,
+      "icao24": "af4ede",
+      "registration": "170353",
+      "typeCode": "H53S"
+    },
+    {
+      "active": true,
+      "icao24": "af4efb",
+      "registration": "24-14568",
+      "typeCode": "H60"
+    },
+    {
+      "active": true,
+      "icao24": "c01323",
+      "registration": "C-FHGK",
+      "typeCode": "B06"
+    },
+    {
+      "active": true,
+      "icao24": "c018d4",
+      "registration": "C-FJKL",
+      "typeCode": "C182"
+    },
+    {
+      "active": true,
+      "icao24": "c0224f",
+      "registration": "C-FMZU",
+      "typeCode": "E190"
+    },
+    {
+      "active": true,
+      "icao24": "c022df",
+      "registration": "C-FNFI",
+      "typeCode": "B429"
+    },
+    {
+      "active": true,
+      "icao24": "c04bc5",
+      "registration": "C-GCSA",
+      "typeCode": "R22"
+    },
+    {
+      "active": true,
+      "icao24": "c05e87",
+      "registration": "C-GJUS",
+      "typeCode": "CL35"
+    },
+    {
+      "active": true,
+      "icao24": "c06091",
+      "registration": "C-GKOU",
+      "typeCode": "C177"
+    },
+    {
+      "active": true,
+      "icao24": "c0630b",
+      "registration": "C-GLNE",
+      "typeCode": "AS50"
+    },
+    {
+      "active": true,
+      "icao24": "c0791c",
+      "registration": "C-GTWL",
+      "typeCode": "LJ35"
+    },
+    {
+      "active": true,
+      "icao24": "c08907",
+      "registration": "C-GZXE",
+      "typeCode": "C172"
+    },
+    {
+      "active": true,
+      "icao24": "c81b4f",
+      "registration": "ZK-IXR",
+      "typeCode": "R22"
+    },
+    {
+      "active": true,
+      "icao24": "e17216",
+      "registration": "LV-WHV",
+      "typeCode": "BE9L"
+    },
+    {
+      "active": true,
+      "icao24": "e4992c",
+      "registration": "FAB1371",
+      "typeCode": "TUCA"
+    },
+    {
+      "active": true,
+      "icao24": "e49938",
+      "registration": "FAB1333",
+      "typeCode": "TUCA"
+    },
+    {
+      "active": true,
+      "icao24": "e4993d",
+      "registration": "FAB1449",
+      "typeCode": "TUCA"
+    }
+  ],
+  "aircraftTypes": [],
+  "airlines": [],
+  "baseRevision": "mictronics-39ccb700a2b1f3f5e8ad473091fdf17a2750fac2.part-0001-684d0fb806e2",
+  "deactivatedIcao24": [],
+  "generatedAt": "2026-12-13T07:41:26Z",
+  "revision": "mictronics-39ccb700a2b1f3f5e8ad473091fdf17a2750fac2",
+  "schemaVersion": 1,
+  "source": {
+    "id": "mictronics-aircraft-database",
+    "licence": "ODC Attribution License (ODC-By)",
+    "licenceUrl": "https://github.com/Mictronics/aircraft-database/blob/main/LICENSE",
+    "name": "Mictronics Aircraft Database",
+    "url": "https://github.com/Mictronics/aircraft-database"
+  }
+}
